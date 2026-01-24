@@ -1035,7 +1035,7 @@ function App() {
       <div className="filter-buttons">
         <div className="filter-group">
           <h4>Cuisine:</h4>
-          <div className="filter-btns">
+          <div className="filter-btns cuisine-row">
             <button
               className={`filter-btn ${selectedCuisine === 'all' ? 'active' : ''}`}
               onClick={() => setSelectedCuisine('all')}
@@ -1056,7 +1056,7 @@ function App() {
         
         <div className="filter-group">
           <h4>Difficulty:</h4>
-          <div className="filter-btns">
+          <div className="filter-btns difficulty-row">
             <button
               className={`filter-btn ${selectedDifficulty === 'all' ? 'active' : ''}`}
               onClick={() => setSelectedDifficulty('all')}
